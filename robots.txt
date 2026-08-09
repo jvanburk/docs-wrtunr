@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blog-682pk6.indcuan.sbs/sitemap.xml
